@@ -1,5 +1,3 @@
-# Marmitaria
-
 # Sistema de Vendas - Loja de Marmitas
 
 Este projeto é uma aplicação em Python desenvolvida para gerenciar o processo de pedidos em uma marmitaria, permitindo a escolha de sabores e tamanhos com cálculo automático de valores.
